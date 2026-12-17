@@ -11,7 +11,7 @@ import {
 const PaymentNote = ({ payType, cheque }) => {
   if (payType === "ace" || payType === "acb") {
     return (
-      <p className="text-center text-[12.92px] leading-snug">
+      <p className="text-center text-[14px] leading-snug">
         &ldquo;{cheque}&rdquo;
         <br />
         নামে একাউন্ট পে&apos; চেক হবে
@@ -20,7 +20,7 @@ const PaymentNote = ({ payType, cheque }) => {
   }
   if (payType === "br") {
     return (
-      <p className="text-center text-[12.92px] leading-snug">
+      <p className="text-center text-[14px] leading-snug">
         &ldquo;ক্রয় সম্পাদকের&rdquo;
         <br />
         নামে বেয়ারার চেক হবে
@@ -77,7 +77,7 @@ const RentTorNote = ({ period }) => (
 );
 
 const PageContainer = ({ children }) => (
-  <div className="print-page w-full max-w-[210mm] h-[277mm] min-h-[277mm] mx-auto bg-white text-black p-[10mm] shadow-md border border-gray-300 flex flex-col text-[14px] leading-relaxed">
+  <div className="print-page w-full max-w-[210mm] h-[277mm] min-h-[277mm] mx-auto bg-white text-black p-[10mm] shadow-md border border-gray-300 flex flex-col text-[15.17px] leading-relaxed">
     {children}
   </div>
 );
@@ -92,7 +92,7 @@ const ItemDescription = ({ item, bullet = true }) => (
   <>
     {bullet ? `- ${item.item}` : item.item}
     {item.breakdown && (
-      <div className="pl-2 text-[10.77px] leading-snug break-words">
+      <div className="pl-2 text-[11.67px] leading-snug break-words">
         - {item.breakdown}
       </div>
     )}
@@ -127,9 +127,9 @@ const Print = ({
       <PageContainer>
         <div className="shrink-0">
           <div className="relative text-center mb-2">
-            <h1 className="text-[21.54px] leading-[1.4] font-bold">সিএমইএস</h1>
-            <p className="text-[17.23px] leading-[1.5] font-semibold">কেন্দ্রীয় ব্যয়</p>
-            <div className="sm:absolute sm:right-0 sm:top-0 text-right text-[12.92px] leading-[1.3333]">
+            <h1 className="text-[23.33px] leading-[1.4] font-bold">সিএমইএস</h1>
+            <p className="text-[18.67px] leading-[1.5] font-semibold">কেন্দ্রীয় ব্যয়</p>
+            <div className="sm:absolute sm:right-0 sm:top-0 text-right text-[14px] leading-[1.3333]">
               {data.payType === "ft" && (
                 <p className="font-semibold text-blue-900">
                   ফান্ড ট্রান্সফার (Fund Transfer)
@@ -139,9 +139,9 @@ const Print = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-12 gap-2 text-[12.92px] leading-[1.3333] mb-1.5">
+          <div className="grid grid-cols-12 gap-2 text-[14px] leading-[1.3333] mb-1.5">
             <div className="col-span-7 space-y-0.5">
-              <p className="font-bold text-[15.08px] leading-[1.4286]">ব্যয় প্রস্তাব</p>
+              <p className="font-bold text-[16.34px] leading-[1.4286]">ব্যয় প্রস্তাব</p>
               <p>
                 <span className="font-semibold">ব্যয় প্রস্তাবকারীর নাম:</span>{" "}
                 {data.name}
@@ -169,11 +169,11 @@ const Print = ({
             </div>
           </div>
 
-          <p className="text-[12.92px] leading-[1.3333] mb-1">
+          <p className="text-[14px] leading-[1.3333] mb-1">
             পরিকল্পনা সূত্র (নং সহ): ................................................
           </p>
 
-          <div className="flex justify-between items-center text-[12.92px] leading-[1.3333] font-semibold mb-1">
+          <div className="flex justify-between items-center text-[14px] leading-[1.3333] font-semibold mb-1">
             <span>প্রাক্কলিত ব্যয়</span>
             <span>(প্রাসঙ্গিক কাগজপত্র সংযোজিত করুন)</span>
             <span className="w-16" />
@@ -181,7 +181,7 @@ const Print = ({
         </div>
 
         <div className="flex-1 min-h-0 flex flex-col">
-          <table className="w-full h-full border-collapse border border-black text-[12.92px] leading-[1.3333] table-fixed">
+          <table className="w-full h-full border-collapse border border-black text-[14px] leading-[1.3333] table-fixed">
             <thead>
               <tr className="bg-gray-50">
                 <th className="border border-black px-2 py-1.5 text-center w-[28%]">
@@ -279,20 +279,20 @@ const Print = ({
         </div>
 
         <div className="shrink-0 pt-2">
-          <p className="text-[12.92px] leading-[1.3333]">
+          <p className="text-[14px] leading-[1.3333]">
             <span className="font-semibold">মোট প্রাক্কলিত ব্যয় (কথায়):</span>{" "}
             {inwordText}
           </p>
 
-          <div className="flex justify-end mt-3 text-[12.92px] leading-[1.3333]">
+          <div className="flex justify-end mt-3 text-[14px] leading-[1.3333]">
             <div className="w-64 space-y-1">
-              <p>মনোনীত ক্রয় সম্পাদকের নাম: ............................</p>
+              <p>মনোনীত ক্রয় সম্পাদকের নাম:....................... </p>
               <p>সহায়তাকারী: ...........................................</p>
-              <p>প্রস্তাবকারী: ............................................</p>
+              <p>প্রস্তাবকারী: .............................................</p>
             </div>
           </div>
 
-          <div className="grid grid-cols-3 pt-10 text-[12.92px] leading-[1.3333] font-semibold">
+          <div className="grid grid-cols-3 pt-10 text-[14px] leading-[1.3333] font-semibold">
             <div className="text-left">চেয়ারম্যান</div>
             <div className="text-center">
               স্বাক্ষর
@@ -308,9 +308,9 @@ const Print = ({
       <PageContainer>
         <div className="shrink-0">
           <div className="relative text-center mb-2">
-            <h1 className="text-[21.54px] leading-[1.4] font-bold">সিএমইএস</h1>
-            <p className="text-[17.23px] leading-[1.5] font-semibold">সম্পূর্ণ কর্ম ব্যয় পরিকল্পনা</p>
-            <div className="sm:absolute sm:right-0 sm:top-0 text-right text-[12.92px] leading-[1.3333]">
+            <h1 className="text-[23.33px] leading-[1.4] font-bold">সিএমইএস</h1>
+            <p className="text-[18.67px] leading-[1.5] font-semibold">সম্পূর্ণ কর্ম ব্যয় পরিকল্পনা</p>
+            <div className="sm:absolute sm:right-0 sm:top-0 text-right text-[14px] leading-[1.3333]">
               {data.payType === "ft" && (
                 <p className="font-semibold text-blue-900">
                   ফান্ড ট্রান্সফার (Fund Transfer)
@@ -320,7 +320,7 @@ const Print = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-12 gap-2 text-[12.92px] leading-[1.3333] mb-1.5">
+          <div className="grid grid-cols-12 gap-2 text-[14px] leading-[1.3333] mb-1.5">
             <div className="col-span-8 space-y-0.5">
               <p>
                 <span className="font-semibold">পরিকল্পনাকারী:</span> {data.name}
@@ -341,7 +341,7 @@ const Print = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-12 gap-2 text-[12.92px] leading-[1.3333] mb-1.5">
+          <div className="grid grid-cols-12 gap-2 text-[14px] leading-[1.3333] mb-1.5">
             <div className="col-span-4">সম্পাদনের কাল:</div>
             <div className="col-span-4">
               তারিখ থেকে: {formatedDateDotBn(data.dateStart)}
@@ -351,8 +351,8 @@ const Print = ({
             </div>
           </div>
 
-          <p className="text-[12.92px] leading-[1.3333]">আনুমানিক ব্যয় (যথাসম্ভব বিস্তারিত)</p>
-          <div className="flex justify-between items-center text-[12.92px] leading-[1.3333] font-semibold mb-1">
+          <p className="text-[14px] leading-[1.3333]">আনুমানিক ব্যয় (যথাসম্ভব বিস্তারিত)</p>
+          <div className="flex justify-between items-center text-[14px] leading-[1.3333] font-semibold mb-1">
             <span>প্রাক্কলিত ব্যয়</span>
             <span>(প্রাসঙ্গিক কাগজপত্র সংযোজিত করুন)</span>
             <span className="w-16" />
@@ -360,7 +360,7 @@ const Print = ({
         </div>
 
         <div className="flex-1 min-h-0 flex flex-col">
-          <table className="w-full h-full border-collapse border border-black text-[12.92px] leading-[1.3333] table-fixed">
+          <table className="w-full h-full border-collapse border border-black text-[14px] leading-[1.3333] table-fixed">
             <thead>
               <tr className="bg-gray-50">
                 <th className="border border-black px-2 py-1.5 text-center w-[34%]">
@@ -437,7 +437,7 @@ const Print = ({
         </div>
 
         <div className="shrink-0 pt-2">
-          <div className="grid grid-cols-12 gap-2 text-[12.92px] leading-[1.3333]">
+          <div className="grid grid-cols-12 gap-2 text-[14px] leading-[1.3333]">
             <div className="col-span-7 space-y-1">
               <p className="font-semibold">
                 আনুমানিক মোট প্রাক্কলিত ব্যয় বা মোট মূল্য:
@@ -452,7 +452,7 @@ const Print = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-3 pt-10 text-[12.92px] leading-[1.3333] font-semibold">
+          <div className="grid grid-cols-3 pt-10 text-[14px] leading-[1.3333] font-semibold">
             <div className="text-left">চেয়ারম্যান</div>
             <div className="text-center">
               স্বাক্ষর
@@ -469,23 +469,23 @@ const Print = ({
         <PageContainer>
           <div className="shrink-0">
             <div className="text-center mb-3">
-              <h1 className="text-[19.38px] leading-[1.5556] font-bold">
+              <h1 className="text-[21px] leading-[1.5556] font-bold">
                 সেন্টার ফর ম্যাস এডুকেশন ইন সায়েন্স (সিএমইএস)
               </h1>
-              <p className="text-[12.92px] leading-[1.3333]">
+              <p className="text-[14px] leading-[1.3333]">
                 বাড়ি নং ৫/৪, ব্লক- এফ, লালমাটিয়া, ঢাকা ১২০৭
               </p>
-              <p className="text-[17.23px] leading-[1.5] font-bold mt-2">GO থেকে খরচের চার্ট</p>
-              <p className="text-[12.92px] leading-[1.3333]">তারিখ: {formatedDateDotBn(data.dt)}</p>
+              <p className="text-[18.67px] leading-[1.5] font-bold mt-2">GO থেকে খরচের চার্ট</p>
+              <p className="text-[14px] leading-[1.3333]">তারিখ: {formatedDateDotBn(data.dt)}</p>
             </div>
 
-            <p className="text-[12.92px] leading-[1.3333] mb-2">
+            <p className="text-[14px] leading-[1.3333] mb-2">
               <span className="font-semibold">বিষয়:</span> {data.subject}
             </p>
           </div>
 
           <div className="flex-1 min-h-0 flex flex-col">
-            <table className="w-full h-full border-collapse border border-black text-[12.92px] leading-[1.3333] table-fixed">
+            <table className="w-full h-full border-collapse border border-black text-[14px] leading-[1.3333] table-fixed">
               <thead>
                 <tr className="bg-gray-50">
                   <th className="border border-black px-2 py-1.5 text-center w-[8%]">
@@ -557,7 +557,7 @@ const Print = ({
             </table>
           </div>
 
-          <div className="shrink-0 pt-4 text-[12.92px] leading-[1.3333]">
+          <div className="shrink-0 pt-4 text-[14px] leading-[1.3333]">
             <div className="space-y-2">
               <p className="font-bold">সিএস কমিটির সুপারিশ:</p>
               <p>জনাব মো. ওমর ফারুক হায়দার -----------------------------------------</p>
@@ -575,17 +575,17 @@ const Print = ({
         <PageContainer>
           <div className="shrink-0">
             <div className="text-center mb-3">
-              <h1 className="text-[19.38px] leading-[1.5556] font-bold">
+              <h1 className="text-[21px] leading-[1.5556] font-bold">
                 সেন্টার ফর ম্যাস এডুকেশন ইন সায়েন্স (সিএমইএস)
               </h1>
-              <p className="text-[12.92px] leading-[1.3333]">
+              <p className="text-[14px] leading-[1.3333]">
                 বাড়ি নং ৫/৪, ব্লক- এফ, লালমাটিয়া, ঢাকা-১২০৭
               </p>
-              <p className="text-[17.23px] leading-[1.5] font-bold mt-2">বেয়ারার চেকের জন্য আবেদন</p>
-              <p className="text-[12.92px] leading-[1.3333] mt-1">প্রজেক্ট: {data.project}</p>
+              <p className="text-[18.67px] leading-[1.5] font-bold mt-2">বেয়ারার চেকের জন্য আবেদন</p>
+              <p className="text-[14px] leading-[1.3333] mt-1">প্রজেক্ট: {data.project}</p>
             </div>
 
-            <div className="flex justify-between items-start text-[12.92px] leading-[1.3333] mb-2">
+            <div className="flex justify-between items-start text-[14px] leading-[1.3333] mb-2">
               <div>
                 <p>বরাবর</p>
                 <p>চেয়ারম্যান</p>
@@ -594,11 +594,11 @@ const Print = ({
               <p>তারিখ: {formatedDateDotBn(data.dt)}</p>
             </div>
 
-            <p className="text-[12.92px] leading-[1.3333] font-bold mb-1.5">
+            <p className="text-[14px] leading-[1.3333] font-bold mb-1.5">
               বিষয়: বেয়ারার চেক অনুমোদনের জন্য আবেদন
             </p>
 
-            <p className="text-[12.92px] mb-2 leading-relaxed">
+            <p className="text-[14px] mb-2 leading-relaxed">
               মহোদয়,
               <br />
               নির্বাহী পরিচালক কর্তৃক মনোনীত ক্রয় সম্পাদকের নামে একটি বেয়ারার চেক
@@ -608,7 +608,7 @@ const Print = ({
           </div>
 
           <div className="flex-1 min-h-0 flex flex-col">
-            <table className="w-full h-full border-collapse border border-black text-[12.92px] leading-[1.3333] table-fixed">
+            <table className="w-full h-full border-collapse border border-black text-[14px] leading-[1.3333] table-fixed">
               <thead>
                 <tr className="bg-gray-50">
                   <th className="border border-black px-2 py-1.5 text-center w-[10%]">
@@ -670,11 +670,11 @@ const Print = ({
           </div>
 
           <div className="shrink-0 pt-2">
-            <p className="text-[12.92px] leading-[1.3333]">
+            <p className="text-[14px] leading-[1.3333]">
               <span className="font-semibold">কথায়:</span> {inwordText}
             </p>
 
-            <div className="grid grid-cols-3 pt-10 text-[12.92px] leading-[1.3333] font-semibold items-end">
+            <div className="grid grid-cols-3 pt-10 text-[14px] leading-[1.3333] font-semibold items-end">
               <div className="text-left">চেয়ারম্যান</div>
               <div className="text-center">নির্বাহী পরিচালক</div>
               <div className="text-left pl-6 space-y-1 font-normal">

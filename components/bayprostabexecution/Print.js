@@ -23,10 +23,10 @@ const Print = ({ show, onClose, data, items }) => {
       title="ব্যয় প্রস্তাব সম্পাদন - প্রিন্ট প্রিভিউ (PDF)"
       documentTitle={`${new Date().toISOString().slice(0, 10)}-Bayprostab-Execution`}
     >
-      <div className="print-page w-full max-w-[210mm] h-[277mm] min-h-[277mm] mx-auto bg-white text-black p-[10mm] shadow-md border border-gray-300 flex flex-col text-[13px] leading-relaxed">
+      <div className="print-page w-full max-w-[210mm] h-[277mm] min-h-[277mm] mx-auto bg-white text-black p-[10mm] shadow-md border border-gray-300 flex flex-col text-[15.17px] leading-relaxed">
         <div className="shrink-0">
-          <div className="flex justify-between items-start text-xs mb-1">
-            <p className="font-bold text-base">ব্যয় প্রস্তাব সম্পাদন</p>
+          <div className="flex justify-between items-start text-[14px] mb-1">
+            <p className="font-bold text-[18.67px]">ব্যয় প্রস্তাব সম্পাদন</p>
             <div className="text-right">
               <p className="font-semibold">প্রজেক্ট: {data.project}</p>
               {data.budgetHead && (
@@ -35,7 +35,7 @@ const Print = ({ show, onClose, data, items }) => {
             </div>
           </div>
 
-          <div className="grid grid-cols-12 gap-2 text-xs mb-2">
+          <div className="grid grid-cols-12 gap-2 text-[14px] mb-2">
             <div className="col-span-6 space-y-0.5">
               <p>
                 <span className="font-semibold">ক্রয় সম্পাদক:</span> {data.staff}
@@ -66,13 +66,13 @@ const Print = ({ show, onClose, data, items }) => {
             </div>
           </div>
 
-          <p className="text-center text-xs font-semibold mb-1">
+          <p className="text-center text-[14px] font-semibold mb-1">
             (প্রাসঙ্গিক কাগজপত্র সংযোজিত করুন)
           </p>
         </div>
 
         <div className="flex-1 min-h-0 flex flex-col">
-          <table className="w-full h-full border-collapse border border-black text-xs table-fixed">
+          <table className="w-full h-full border-collapse border border-black text-[14px] table-fixed">
             <thead>
               <tr className="bg-gray-50">
                 <th className="border border-black px-2 py-1.5 text-center w-[32%]">
@@ -164,12 +164,12 @@ const Print = ({ show, onClose, data, items }) => {
         </div>
 
         <div className="shrink-0 pt-2">
-          <p className="text-xs">
+          <p className="text-[14px]">
             <span className="font-semibold">মোট ব্যয় (কথায়):</span>{" "}
             {inwordUnicode(total)} টাকা মাত্র
           </p>
 
-          <div className="grid grid-cols-12 gap-2 text-xs mt-3">
+          <div className="grid grid-cols-12 gap-2 text-[14px] mt-3">
             <div className="col-span-6">
               <span className="font-semibold">অগ্রিম সমন্বয় করণের তারিখ:</span>{" "}
               {formatedDateDotBn(data.dt2)}
@@ -181,7 +181,7 @@ const Print = ({ show, onClose, data, items }) => {
             </div>
           </div>
 
-          <div className="grid grid-cols-3 pt-12 text-xs font-semibold">
+          <div className="grid grid-cols-3 pt-12 text-[14px] font-semibold">
             <div className="text-left">নির্বাহী পরিচালক</div>
             <div className="text-center">
               স্বাক্ষর
