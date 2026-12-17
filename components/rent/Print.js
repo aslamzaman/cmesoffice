@@ -92,7 +92,7 @@ const ItemDescription = ({ item, bullet = true }) => (
   <>
     {bullet ? `- ${item.item}` : item.item}
     {item.breakdown && (
-      <div className="pl-2 text-[11.67px] leading-snug break-words">
+      <div className="pl-2 text-[12px] leading-snug break-words">
         - {item.breakdown}
       </div>
     )}
