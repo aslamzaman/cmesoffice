@@ -12,8 +12,12 @@ body {
     margin: 10mm;
   }
 
+  body,
+  .print-page {
+    font-family: "Noto Serif Bengali", "Noto Serif Bengali Fallback", serif !important;
+  }
+
   body {
-    font-family: var(--font-noto-serif-bengali), "Noto Serif Bengali", serif !important;
     background: #ffffff !important;
     color: #000000 !important;
     -webkit-print-color-adjust: exact;
